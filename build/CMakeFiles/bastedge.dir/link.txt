@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/bastedge.dir/main.cpp.o -o bastedge 

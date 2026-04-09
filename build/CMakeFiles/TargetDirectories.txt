@@ -1,0 +1,3 @@
+/home/rasmus/Dokument/Projekt/Bastion/build/CMakeFiles/bastedge.dir
+/home/rasmus/Dokument/Projekt/Bastion/build/CMakeFiles/edit_cache.dir
+/home/rasmus/Dokument/Projekt/Bastion/build/CMakeFiles/rebuild_cache.dir
